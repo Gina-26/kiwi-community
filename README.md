@@ -11,7 +11,7 @@
 [![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white)](https://vercel.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a78bfa.svg)](LICENSE)
 
-[**Live Demo →**](https://kiwigua.vercel.app)&nbsp;&nbsp;·&nbsp;&nbsp;[Report a Bug](https://github.com/yourusername/kiwi-community/issues)&nbsp;&nbsp;·&nbsp;&nbsp;[Request a Feature](https://github.com/yourusername/kiwi-community/issues)
+[**Live Demo →**](https://kiwigua.vercel.app)&nbsp;&nbsp;·&nbsp;&nbsp;[Report a Bug](https://github.com/Gina-26/kiwi-community/issues)&nbsp;&nbsp;·&nbsp;&nbsp;[Request a Feature](https://github.com/Gina-26/kiwi-community/issues)
 
 <br />
 
@@ -101,7 +101,7 @@ Users get a persistent anonymous identity via browser cookies. The deep-purple g
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/kiwi-community.git
+git clone https://github.com/Gina-26/kiwi-community.git
 cd kiwi-community
 
 # 2. Install dependencies
@@ -196,7 +196,7 @@ kiwi-community/
 
 ### One-click deploy to Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/kiwi-community)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Gina-26/kiwi-community)
 
 1. Click the button above, or import the repo in the [Vercel Dashboard](https://vercel.com/new)
 2. Add the four environment variables under **Project Settings → Environment Variables**
